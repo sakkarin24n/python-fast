@@ -1,0 +1,1 @@
+CREATE DATABASE fastapi_async_thai_test_db;

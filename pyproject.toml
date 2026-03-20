@@ -1,0 +1,26 @@
+[project]
+name = "fastapi-async-thai-app"
+version = "0.1.0"
+description = "Async FastAPI example with SQLAlchemy 2.x and asyncpg"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi",
+  "uvicorn",
+  "sqlalchemy",
+  "asyncpg",
+  "pydantic",
+  "pydantic-settings",
+  "email-validator",
+  "python-jose",
+  "passlib[bcrypt]",
+  "python-multipart",
+  "alembic",
+  "pytest",
+  "pytest-asyncio",
+  "httpx",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
